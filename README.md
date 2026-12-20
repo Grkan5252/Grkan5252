@@ -11,8 +11,7 @@ I’m working toward becoming a full-stack developer.
 
 ## 💻 My Projects
 
-- [Personal Introduction Page]-(https://github.com/Grkan5252/kisisel-tanitim)
-  A simple HTML page where I introduce myself and share my learning goals.
+- [Personal Introduction Page](https://github.com/Grkan5252/kisisel-tanitim) — A simple HTML page where I introduce myself and share my learning goals.
 <!--
 **Grkan5252/Grkan5252** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
